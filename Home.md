@@ -1,7 +1,7 @@
 # Garage Door Opener Using Raspberry Pi Zero W
 
 ### Parts
-* Raspberry Pi Zero W  [Microcetner](https://www.microcenter.com/product/486575/raspberry-pi-zero-w)  
+* Raspberry Pi Zero W  $5 [Microcetner](https://www.microcenter.com/product/486575/raspberry-pi-zero-w)  
 * 3V Relay 10 for  (Just need a relay that will actuate from using 3V-5V DC)  
   * You can probably find more for cheaper or you could go make things easier and go with a [relay components](https://www.ebay.com/sch/181693/i.html?_from=R40&_nkw=relay&LH_TitleDesc=0&Number%2520of%2520Pins=5%252DPin)
 * If you don't use a replay component then you will need a transistor.
