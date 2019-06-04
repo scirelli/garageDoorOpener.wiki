@@ -3,7 +3,7 @@
 ### Parts
 * Raspberry Pi Zero W  $5 [Microcetner](https://www.microcenter.com/product/486575/raspberry-pi-zero-w)  
 * 3V Relay 10 for $6 [ebay](https://www.ebay.com/itm/Mini-3V-DC-10A-High-Current-SONGLE-Power-Relay-5-PINS-SRD-3VDC-SL-C-PCB-Type/232997532979?hash=item363fbc3533:m:maj0QmuTwzxPiXn7h_uSPpQ) (Just need a relay that will actuate using 3V-5V DC)  
-  * You can probably find more for cheaper or you could go make things easier and go with a [relay components](https://www.ebay.com/sch/181693/i.html?_from=R40&_nkw=relay&LH_TitleDesc=0&Number%2520of%2520Pins=5%252DPin)
+  * You can probably find more for cheaper or you could make things easier and go with a [relay components](https://www.ebay.com/sch/181693/i.html?_from=R40&_nkw=relay&LH_TitleDesc=0&Number%2520of%2520Pins=5%252DPin)
 * If you don't use a replay component then you will need a transistor.
   * [NPN Transistor](https://www.ebay.com/itm/50-x-2N3904-NPN-Transistor-USA-SELLER-Free-Shipping/223348377084?epid=1401502903&hash=item340099c5fc:g:mWEAAOSwBahVT8uv) 50 for $3
 * I used a 4ohm resistor instead of directly shorting the wires.
